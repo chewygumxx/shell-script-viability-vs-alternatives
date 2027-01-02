@@ -1,10 +1,5 @@
 ---
-ctime: 2026-12-27T01:16:41Z
-mtime: 2026-12-30T09:21:17Z
 title: Review Git Mirror Script
-tags:
-  - chatgpt
-  - transcript
 provenance:
   provider: openai
   product: chatgpt
